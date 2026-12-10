@@ -17,8 +17,8 @@ Our proposed hackathon project aims to address this limitation by adopting a gen
 4. Reinforcement Learning Integration
 
 **Data Preparation:**
-- Identify relevant datasets (e.g. vdW bilayers database, JARVIS-DFT 2D)
-- Extract material properties (band gaps, lattice parameters, interlayer distance, band alignment, etc.)
+- Identify relevant datasets (e.g. vdW bilayers database, JARVIS-DFT 2D, etc.)
+- Extract material properties (e.g. band gaps, lattice parameters, interlayer distance, band alignment, etc.)
 - Define any valid material combinations and structural constraints
 - Build a training dataset and train/validation/test splits
 
