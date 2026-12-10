@@ -1,4 +1,4 @@
-# RL-Guided Diffusion Model for van der Waals (vdW) Heterostructures
+# Reinforcement-Learning-Guided Diffusion Model for van der Waals (vdW) Heterostructures
 **Group Members: Angus, Fatiha, Hamza, Ian**
 
 ## Project Idea
