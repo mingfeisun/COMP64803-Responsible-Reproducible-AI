@@ -30,7 +30,8 @@ Our proposed hackathon project aims to address these limitations through a gener
 
 **Surrogate Model for Property Predictions:**
 - Train a surrogate model to do property predictions
-- Evaluate on held-out data 
+- Evaluate on held-out data
+
 Note: Density functional theory calculations would take too long to work, so we need to do some sort of surrogate modelling to quantify the outputs from the reinforcement-learning-guided diffusion model. We don’t need to apply this surrogate model for the diffusion model as it outputs a distribution of structures it has been trained on, but the RL-guided model will not be.  
 
 **Reinforcement Learning Integration:**
